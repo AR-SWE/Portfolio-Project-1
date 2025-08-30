@@ -4,33 +4,87 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <!-- <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png"> -->
   
-  <title>Frontend Mentor | Loopstudios landing page</title>
+  <title>Loopstudios landing page</title>
 
   
 </head>
 <body>
 
+  <header>
+    <section class="nav-container Wrapper">
+      <img src="images/logo.svg" alt="Logo" class="logo">
+
+      <button  id="open-sidebar-button" onclick="openSidebar()"><img src="images/icon-hamburger.svg" alt=""></button>
+      
+      <nav id="navbar">
+         <ul>
+          <li><button id="close-sidebar-button"  onclick="closeSidebar()"><img src="images/icon-close.svg" alt=""></button></li>
+          <li><a href="#" class="link">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Support</a></li>
+         </ul>
+      </nav>
+    </section>
+      
+      <section class="hero">
+        <picture class="hero-image">
+          <source media="(width >= 1100px)" srcset="images/desktop/image-hero.jpg" width="1440" height="650"/>
+          <source media="(width >= 700px)" srcset="images/desktop/image-hero.jpg"  width="1440" height="650"/>
+          <img src="images/mobile/image-hero.jpg" alt="Playing on VR" width="750" height="1300"/>
+        </picture>
+        <div class="title">
+          <h1>Immersive experiences that deliver</h1>
+        </div>
+        
+      </section>
+  </header>
+
+  <main>
+    <section class="Interactive Wrapper">
+  
+      <picture class="interactive-image">
+        <source media="(width >= 1100px)" srcset="images/desktop/image-interactive.jpg" width="731" height="500"/>
+        <source media="(width >= 700px)" srcset="images/desktop/image-interactive.jpg"  width="731" height="500"/>
+        <img src="images/mobile/image-interactive.jpg" alt="" width="654" height="448"/>
+      </picture>
+  
+      <div class="interactive-text">
+        <h1>The leader in interactive VR</h1>
+        <p>Founded in 2011, Loopstudios has been producing world-class virtual reality 
+          projects for some of the best companies around the globe. Our award-winning 
+          creations have transformed businesses through digital experiences that bind 
+          to their brand.</p>
+      </div>
+
+    </section>
+  </main>
+  
+      
+      
+      
+   
+  
   <script src="script.js"></script>
 </body>
 </html>
 
 
-  <!-- About
-  Careers
-  Events
-  Products
-  Support
 
-  Immersive experiences that deliver
 
-  The leader in interactive VR
 
-  Founded in 2011, Loopstudios has been producing world-class virtual reality 
-  projects for some of the best companies around the globe. Our award-winning 
-  creations have transformed businesses through digital experiences that bind 
-  to their brand.
+  
+<!-- 
+
+
+  
+
+  
+
+  
 
   Our creations
 
