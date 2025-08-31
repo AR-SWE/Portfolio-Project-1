@@ -1,5 +1,7 @@
 const navbar = document.getElementById("navbar");
 const links = document.querySelectorAll("nav a");
+const year = document.getElementById("year");
+const date = new Date();
 
 function openSidebar(){
     navbar.classList.add("show");
@@ -16,3 +18,5 @@ links.forEach(link => link.addEventListener("click",
 document.getElementById("Btn").addEventListener("click", 
     event => event.preventDefault()
 );
+
+year.textContent = date.getFullYear();
