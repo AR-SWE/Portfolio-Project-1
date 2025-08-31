@@ -22,13 +22,33 @@
         --c-white: hsl(0, 0%, 100%);
         --c-black: hsl(0, 0%, 0%);
         --c-grey: hsl(0, 0%, 50%);
-
-        --text-color: var(--c-white);
     }
 }
 
 @layer Typography{
 
+    h1{
+        font-family: 'Josefin Sans';
+        font-weight: 300;
+        text-transform: uppercase;
+        font-size: 40px;
+        color: var(--c-black);
+    }
+    h2{
+        font-family: 'Josefin Sans';
+        font-weight: 300;
+        text-transform: uppercase;
+        font-size: min(25px, 7vw);
+        color: var(--c-white);
+        width: 8ch;
+    }
+    p{
+        font-family: Alata, Open_Sans, Roboto;
+        font-weight: 400;
+        line-height: 1.9;
+        font-size: min(15px, 4vw);
+        color: var(--c-grey);
+    }
 }
 
 @layer Global{
@@ -36,12 +56,12 @@
     ::before,
     ::after{
         box-sizing: border-box;
-        color: var(--c-white); /* TEMP */
         margin: 0;
     }
 
     body{
         font-family: 'Alata', Arial, Helvetica, sans-serif;
+        padding-block-end: 150px; /* TEMP */
     }
 
     img{
@@ -110,6 +130,7 @@
         padding: 0;
     }
     nav a{
+        color: var(--c-white);
         display: flex;
         padding-block-start: 40px;
         padding-inline-start: 40px;
@@ -203,10 +224,10 @@
 
 @layer Hero{
     header{
-        height: 173.5vw;
+        height: 173.5vw; /* 650px */
 
         @media(width >= calc(700 / 16 * 1rem)){
-            height: 45vw;
+            height: 45vw; /* 650px */
         }
     }
     .hero{
@@ -218,7 +239,6 @@
         }
         img{
             width: 100vw;
-            object-fit: cover;
         }
         .title{
             border: 2px solid var(--c-white);
@@ -228,42 +248,28 @@
             margin-block-start: 48vw; /* 180px */
         }
         h1{
-            font-family: 'Josefin Sans';
-            font-weight: 300;
-            text-transform: uppercase;
+            color: var(--c-white);
+            font-size: 11vw;
             width: 11ch;
-            font-size: 11vw; /* 40px */
         }
         @media(width >= calc(700 / 16 * 1rem)){
             .title{
                 margin-inline: unset;
-                margin-inline-start: 8vw;
+                margin-inline-start: 8vw; /* 115px at 1440 */
                 margin-block-start: 12vw; /* 180px */
             }
             h1{
                 width: 13ch;
-                font-size: 6vw;
+                font-size: 5.2vw; /* 75px */
             }
-        }
-    
-        @media(width >= calc(1100 / 16 * 1rem)){
-            .title{
-                margin-inline: unset;
-                margin-inline-start: 8vw;
-                margin-block-start: 12vw; /* 180px */
-            }
-            h1{
-                width: 13ch;
-                font-size: 5.3vw; /* 75px */
-            }
-        }
+        }    
     }
 }
 
 @Layer Interactive{
     
     .Interactive{
-        padding-block-end: 60px; /* TEMP */
+        padding-block-end: calc(100 / 16 * 1rem);
         
         @media(width >= calc(1100 / 16 * 1rem)){
             grid-template-columns: 8vw 42vw 42vw 8vw;
@@ -278,26 +284,29 @@
             justify-self: center;
         }
         h1{
-           font-weight: 300;
-           font-family: 'Josefin Sans';
-           color: var(--c-black);
-           text-transform: uppercase;
-           text-align: center;
-           font-size: 35px;
+           font-size: min(40px, 11vw);
            max-width: 23ch;
+           text-align: center;
            margin-inline: auto;
-           padding-block-end: 20px;
+           padding-block-end: calc(20 / 16 * 1rem);
         }
         p{
-            font-family: Alata, Open_Sans, Roboto;
-            font-weight: 400;
-            color: var(--c-grey); /*  TEMP */
-            line-height: 1.9;
-            text-align: center;
             width: 34ch;
+            text-align: center;
             margin-inline: auto;
-            font-size: min(15px, 4vw);
         }
+         
+        @media(width >= calc(600 / 16 * 1rem)){
+            h1{
+                width: 40ch;
+                letter-spacing: -3px;
+                font-size: min(40px, 6vw);
+            }
+            p{
+                width: 45ch;
+            }
+        }
+
         @media(width >= calc(1100 / 16 * 1rem)){
                   
             .interactive-image{
@@ -306,17 +315,80 @@
 
             .interactive-text{
                 grid-column: 3;
-                background-color: white;
-                padding: 65px;
+                background-color: var(--c-white);
+                padding: calc(65 / 16 * 1rem);
                 align-self: flex-end;
-                margin-inline-start: -120px;
+                margin-inline-start: calc(-120 / 16 * 1rem);
             }
             h1{
-                width: 23ch;
+                width: 18ch;
                 margin-inline: auto;
+                letter-spacing: unset;
             }
             p{
                 width: 45ch;
+            }
+        }
+    }
+}
+
+@Layer Creations{
+    .creations{
+        h1{
+            padding-block-end: 40px;
+            font-size: min(40px, 10.7vw);
+            margin-inline: auto;
+        }
+        
+        .activities-container{
+            display: grid;
+            grid-template-rows: repeat(8, 1fr);
+            row-gap: 50px;
+            padding-block-end: 50px;
+        }
+        img{
+           position: relative;
+           z-index: -1;
+           filter: brightness(.8);
+        }
+        h2{
+            margin-block-start: -75px;
+            margin-inline-start: 15px;
+        }
+        a{
+            text-transform: uppercase;
+            border: 2px solid black;
+            width: fit-content;
+            margin-inline: auto;
+            padding: 10px 45px;
+            letter-spacing: 5px;
+            color: var(--c-black);
+        }
+        a:hover{
+            color: var(--c-white);
+            background-color: var(--c-black);
+        }
+
+        @media(width >= calc(700 / 16 * 1rem)){
+            h1{
+                margin-inline: unset;
+                padding-block-end: 70px;
+            }
+            .activities-container{
+                display: grid;
+                grid-template-rows: repeat(2, 1fr);
+                grid-template-columns: repeat(4, min(256px, 18vw));
+                column-gap: 30px;
+                margin-inline: auto;
+            }
+            h2{
+                font-size: min(31px, 2.3vw);
+                margin-inline-start: min(40px, 3vw);
+                margin-block-start: max(-90px, -6.5vw);
+            }
+            a{
+                position: absolute;
+                right: 8vw;
             }
         }
     }

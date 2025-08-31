@@ -12,3 +12,7 @@ function closeSidebar(){
 links.forEach(link => link.addEventListener("click", 
     () => closeSidebar()
 ));
+
+document.getElementById("Btn").addEventListener("click", 
+    event => event.preventDefault()
+);
