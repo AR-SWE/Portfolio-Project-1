@@ -31,6 +31,14 @@
         font-family: 'Josefin Sans';
         font-weight: 300;
         text-transform: uppercase;
+        color: var(--c-white);
+        font-size: 11vw;
+        width: 11ch;
+    }
+    h2{
+        font-family: 'Josefin Sans';
+        font-weight: 300;
+        text-transform: uppercase;
         font-size: 40px;
         color: var(--c-black);
     }
@@ -241,11 +249,6 @@
             padding: 25px 30px;
             margin-block-start: 48vw; /* 180px */
         }
-        h1{
-            color: var(--c-white);
-            font-size: 11vw;
-            width: 11ch;
-        }
         @media(width >= calc(700 / 16 * 1rem)){
             .title{
                 margin-inline: unset;
@@ -253,8 +256,8 @@
                 margin-block-start: 12vw; /* 180px */
             }
             h1{
-                width: 13ch;
                 font-size: 5.2vw; /* 75px */
+                width: 13ch;
             }
         }    
     }
@@ -277,7 +280,7 @@
         img{
             justify-self: center;
         }
-        h1{
+        h2{
            font-size: min(40px, 11vw);
            max-width: 23ch;
            text-align: center;
@@ -291,7 +294,7 @@
         }
          
         @media(width >= calc(600 / 16 * 1rem)){
-            h1{
+            h2{
                 width: 40ch;
                 letter-spacing: -3px;
                 font-size: min(40px, 6vw);
@@ -314,7 +317,7 @@
                 align-self: flex-end;
                 margin-inline-start: calc(-120 / 16 * 1rem);
             }
-            h1{
+            h2{
                 width: 18ch;
                 margin-inline: auto;
                 letter-spacing: unset;
@@ -330,7 +333,7 @@
     .creations{
         padding-block-end: calc(100 / 16 * 1rem);
         
-        h1{
+        h2{
             padding-block-end: calc(40 / 16 * 1rem);
             font-size: min(40px, 10.7vw);
             margin-inline: auto;
@@ -366,7 +369,7 @@
         }
 
         @media(width >= calc(700 / 16 * 1rem)){
-            h1{
+            h2{
                 margin-inline: unset;
                 padding-block-end: calc(70 / 16 * 1rem);
             }
@@ -410,6 +413,7 @@
           text-align: center;
           padding-inline: 0;
           padding-block: 40px;
+          font-size: 14px;
         }
         ul a{
            color: var(--c-white);
@@ -423,6 +427,9 @@
         }
         .accounts img{
             padding-inline: 10px;
+        }
+        p{
+            font-size: 14px;
         }
         
         @media(width >= calc(700 / 16 * 1rem)){
