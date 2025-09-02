@@ -13,7 +13,7 @@
   font-family: 'Josefin Sans';
   font-style: normal;
   font-weight: 300;
-  src: url('../fonts/josefin-sans-v33-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('/fonts/josefin-sans-v33-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 }
 
@@ -28,7 +28,7 @@
 @layer Typography{
 
     h1{
-        font-family: 'Josefin Sans';
+        font-family: 'Josefin Sans', Arial, Helvetica, sans-serif;
         font-weight: 300;
         text-transform: uppercase;
         color: var(--c-white);
@@ -36,14 +36,14 @@
         width: 11ch;
     }
     h2{
-        font-family: 'Josefin Sans';
+        font-family: 'Josefin Sans', Arial, Helvetica, sans-serif;
         font-weight: 300;
         text-transform: uppercase;
         font-size: 40px;
         color: var(--c-black);
     }
     h3{
-        font-family: 'Josefin Sans';
+        font-family: 'Josefin Sans', Arial, Helvetica, sans-serif;
         font-weight: 300;
         text-transform: uppercase;
         font-size: min(25px, 7vw);
@@ -51,7 +51,7 @@
         width: 8ch;
     }
     p{
-        font-family: Alata, Open_Sans, Roboto;
+        font-family: Alata, Open_Sans, Roboto, 'sans-serif';
         font-weight: 400;
         line-height: 1.9;
         font-size: min(15px, 4vw);
@@ -141,7 +141,7 @@
             display: flex;
             padding-block-start: 40px;
             padding-inline-start: 40px;
-            font-family: 'Josefin Sans';
+            font-family: 'Josefin Sans', Arial, Helvetica, sans-serif;
         }
         nav li{
             display: flex;
@@ -369,6 +369,7 @@
             padding: 10px 45px;
             letter-spacing: 5px;
             color: var(--c-black);
+            min-width: 18ch;
         }
 
         @media(min-width: calc(700 / 16 * 1rem)){

@@ -10,7 +10,7 @@ function openSidebar(){
 
 function closeSidebar(){
     navbar.classList.remove("show");
-    document.body.style.overflow = "hidden";
+    document.body.style.overflow = "";
 }
 
 links.forEach(link => link.addEventListener("click", 
