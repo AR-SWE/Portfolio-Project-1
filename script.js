@@ -5,10 +5,12 @@ const date = new Date();
 
 function openSidebar(){
     navbar.classList.add("show");
+    document.body.style.overflow = "hidden";
 }
 
 function closeSidebar(){
     navbar.classList.remove("show");
+    document.body.style.overflow = "hidden";
 }
 
 links.forEach(link => link.addEventListener("click", 
