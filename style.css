@@ -92,7 +92,6 @@
     a, button{
         -webkit-tap-highlight-color: transparent;
         -webkit-focus-ring-color: transparent;
-        /* outline: none; */
     }
 
     .visually-hidden {
@@ -358,8 +357,8 @@
            filter: brightness(.8);
         }
         h3{
-            margin-block-start: calc(-75 / 16 * 1rem);
-            margin-inline-start: calc(15 / 16 * 1rem);
+            margin-block-start: -75px; /**/
+            margin-inline-start: 15px;
         }
         a{
             text-transform: uppercase;
@@ -370,6 +369,7 @@
             letter-spacing: 5px;
             color: var(--c-black);
             min-width: 18ch;
+            text-align: center;
         }
 
         @media(min-width: calc(700 / 16 * 1rem)){
