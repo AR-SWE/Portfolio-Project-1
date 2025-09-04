@@ -108,7 +108,7 @@
 @layer Layout{
     .Wrapper{
         display: grid;
-        grid-template-columns: 5vw 1fr 5vw;
+        grid-template-columns: 5% 1fr 5%;
 
         > *{
             grid-column: 2;
@@ -119,7 +119,7 @@
         }
 
         @media(min-width: calc(1100 / 16 * 1rem)){
-            grid-template-columns: 8vw 1fr 8vw;
+            grid-template-columns: 8% 1fr 8%;
         }
     }
 }
@@ -166,7 +166,7 @@
         .logo{
             position: absolute;
             top: 40px;
-            left: 8vw;
+            left: 6%;
             width: 140px;
             z-index: 11;
         }
@@ -182,7 +182,7 @@
                 right: -100%;
                 height: 100vh;
                 height: 100dvh;
-                width: 100vw;
+                width: 100%;
                 z-index: 10;
                 transition: right 300ms ease-in-out;
             }
@@ -201,12 +201,12 @@
                 margin-block-start: 50%;
             }
             .logo{
-                left: 20px;
+                left: 6%;
             }
         }
         @media(min-width: calc(1100 / 16 * 1rem)){
             .logo{
-               left: 8vw;
+               left: 8%;
             }
             nav a{
                 padding-bottom: 10px;
@@ -269,7 +269,7 @@
     }
 }
 
-@Layer Interactive{
+@layer Interactive{
     
     .Interactive{
         padding-block-end: calc(100 / 16 * 1rem);
@@ -335,7 +335,7 @@
     }
 }
 
-@Layer Creations{
+@layer Creations{
     .creations{
         padding-block-end: calc(100 / 16 * 1rem);
         
@@ -420,7 +420,7 @@
     }
 }
 
-@Layer Footer{
+@layer Footer{
     .footer{
        background-color: var(--c-black);
 
