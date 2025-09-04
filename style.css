@@ -216,11 +216,11 @@
                 content: '';
                 width: 0;
                 height: 1px;
-                background-color: white;
+                background-color: var(--c-white);
                 position: absolute;
                 bottom: 0;
-                left: 70%; /* R */
-                transform: translateX(-40%); /* R */
+                left: 70%; /* Because of padding-inline-start */
+                transform: translateX(-40%); /* Because of padding-inline-start */
                 transition: width 300ms ease-in-out;
             }
             nav a:hover::after{
@@ -357,8 +357,8 @@
            filter: brightness(.8);
         }
         h3{
-            margin-block-start: -75px; /**/
-            margin-inline-start: 15px;
+            margin-block-start: calc(-75 / 16 * 1rem);
+            margin-inline-start: calc(15 / 16 * 1rem);
         }
         a{
             text-transform: uppercase;
@@ -406,6 +406,16 @@
                 color: var(--c-white);
                 background-color: var(--c-black);
             }
+            .activity:hover{
+                cursor: pointer;
+
+                img{
+                    filter: opacity(0.4);
+                }
+                h3{
+                    color: var(--c-black);
+                }
+            }
         }
     }
 }
@@ -444,6 +454,7 @@
         }
         .accounts img{
             padding-inline: calc(10 / 16 * 1rem);
+            cursor: pointer;
         }
         p{
             font-size: 14px;
@@ -481,6 +492,44 @@
             p{
                 justify-self: end;
                 font-size: min(14px, 1.7vw);
+            }
+        }
+        @media(min-width: calc(1100 / 16 * 1rem)){
+            ul a{
+               position: relative;
+               padding-block-end: 12px;
+            }
+            ul a::after{
+                content: '';
+                width: 0;
+                height: 2px;
+                background-color: var(--c-white);
+                position: absolute;
+                bottom: 0;
+                left: 50%;
+                transform: translateX(-50%);
+                transition: width 300ms ease-in-out;
+            }
+            ul a:hover::after{
+                width: 50%;
+            }
+            .accounts-images{
+                position: relative;
+                padding-block-end: 12px;
+            }
+            .accounts-images::after{
+                content: '';
+                width: 0;
+                height: 2px;
+                background-color: var(--c-white);
+                position: absolute;
+                bottom: 0;
+                left: 50%;
+                transform: translateX(-50%);
+                transition: width 300ms ease-in-out;
+            }
+            .accounts-images:hover::after{
+                width: 50%;
             }
         }
     }
