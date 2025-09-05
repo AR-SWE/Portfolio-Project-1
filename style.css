@@ -32,7 +32,7 @@
         font-weight: 300;
         text-transform: uppercase;
         color: var(--c-white);
-        font-size: 11vw;
+        font-size: 11dvw;
         width: 11ch;
     }
     h2{
@@ -46,7 +46,7 @@
         font-family: 'Josefin Sans', Arial, Helvetica, sans-serif;
         font-weight: 300;
         text-transform: uppercase;
-        font-size: min(25px, 7vw);
+        font-size: min(25px, 7dvw);
         color: var(--c-white);
         width: 8ch;
     }
@@ -54,7 +54,7 @@
         font-family: Alata, Open_Sans, Roboto, 'sans-serif';
         font-weight: 400;
         line-height: 1.9;
-        font-size: min(15px, 4vw);
+        font-size: min(15px, 4dvw);
         color: var(--c-grey);
     }
 }
@@ -69,6 +69,8 @@
 
     body{
         font-family: 'Alata', Arial, Helvetica, sans-serif;
+        padding-top: env(safe-area-inset-top);
+        padding-bottom: env(safe-area-inset-top);
     }
 
     img{
@@ -232,10 +234,16 @@
 
 @layer Hero{
     header{
-        height: 173.5vw; /* 650px */
+        height: 173.5dvw; /* 650px */
+        background-image: url(images/mobile/image-hero.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+
 
         @media(min-width: calc(700 / 16 * 1rem)){
-            height: 45vw; /* 650px */
+            height: 45dvw; /* 650px */
+            background-image: url(images/desktop/image-hero.jpg);
         }
     }
     .hero{
@@ -246,23 +254,23 @@
             z-index: -1;
         }
         img{
-            width: 100vw;
+            width: 100dvw;
         }
         .title{
             border: 2px solid var(--c-white);
             width: fit-content;
             margin-inline: auto;
             padding: 25px 30px;
-            margin-block-start: 48vw; /* 180px */
+            margin-block-start: 48dvw; /* 180px */
         }
         @media(min-width: calc(700 / 16 * 1rem)){
             .title{
                 margin-inline: unset;
-                margin-inline-start: 8vw; /* 115px at 1440 */
-                margin-block-start: 12vw; /* 180px */
+                margin-inline-start: 8dvw; /* 115px at 1440 */
+                margin-block-start: 12dvw; /* 180px */
             }
             h1{
-                font-size: 5.2vw; /* 75px */
+                font-size: 5.2dvw; /* 75px */
                 width: 13ch;
             }
         }    
@@ -275,7 +283,7 @@
         padding-block-end: calc(100 / 16 * 1rem);
         
         @media(min-width: calc(1100 / 16 * 1rem)){
-            grid-template-columns: 8vw 42vw 42vw 8vw;
+            grid-template-columns: 8dvw 42dvw 42dvw 8dvw;
             
         }
 
@@ -287,7 +295,7 @@
             justify-self: center;
         }
         h2{
-           font-size: min(40px, 11vw);
+           font-size: min(40px, 11dvw);
            max-width: 23ch;
            text-align: center;
            margin-inline: auto;
@@ -303,7 +311,7 @@
             h2{
                 width: 40ch;
                 letter-spacing: -3px;
-                font-size: min(40px, 6vw);
+                font-size: min(40px, 6dvw);
             }
             p{
                 width: 45ch;
@@ -341,7 +349,7 @@
         
         h2{
             padding-block-end: calc(40 / 16 * 1rem);
-            font-size: min(40px, 10.7vw);
+            font-size: min(40px, 10.7dvw);
             margin-inline: auto;
         }
         
@@ -380,18 +388,18 @@
             .activities-container{
                 display: grid;
                 grid-template-rows: repeat(2, 1fr);
-                grid-template-columns: repeat(4, min(256px, 18vw));
+                grid-template-columns: repeat(4, min(256px, 18dvw));
                 column-gap: 30px;
                 margin-inline: auto;
             }
             h3{
-                font-size: min(31px, 2.3vw);
-                margin-block-start: max(-90px, -6.5vw);
-                margin-inline-start: min(40px, 3vw);
+                font-size: min(31px, 2.3dvw);
+                margin-block-start: max(-90px, -6.5dvw);
+                margin-inline-start: min(40px, 3dvw);
             }
             a{
                 position: absolute;
-                right: 8vw;
+                right: 8dvw;
             }
         }
 
@@ -477,11 +485,11 @@
                 grid-column: 1;
             }
             ul a{
-                font-size: min(14px, 1.7vw);
+                font-size: min(14px, 1.7dvw);
             }
             ul li{
                 padding-block: unset;
-                padding-inline-end: min(30px, 3vw);
+                padding-inline-end: min(30px, 3dvw);
             }
             .accounts{
                 grid-row: 1;
@@ -491,7 +499,7 @@
             }
             p{
                 justify-self: end;
-                font-size: min(14px, 1.7vw);
+                font-size: min(14px, 1.7dvw);
             }
         }
         @media(min-width: calc(1100 / 16 * 1rem)){
