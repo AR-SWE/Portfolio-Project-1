@@ -138,7 +138,7 @@
         nav a{
             color: var(--c-white);
             display: flex;
-            padding-block-start: 40px;
+            padding-block-start: 20px;
             padding-inline-start: 40px;
             font-family: 'Josefin Sans', Arial, Helvetica, sans-serif;
         }
@@ -148,7 +148,7 @@
         
         #open-sidebar-button{
             display: none;
-            margin-block-start: 40px;
+            margin-block-start: 20px;
             background: none;
             border: none;
             margin-left: auto;
@@ -164,9 +164,8 @@
             cursor: pointer;
         }
         .logo{
-            position: absolute;
+            position: relative;
             top: 40px;
-            left: 6%;
             width: 140px;
             z-index: 11;
         }
@@ -200,14 +199,8 @@
             .link{
                 margin-block-start: 50%;
             }
-            .logo{
-                left: 6%;
-            }
         }
         @media(min-width: calc(1100 / 16 * 1rem)){
-            .logo{
-               left: 8%;
-            }
             nav a{
                 padding-bottom: 10px;
                 position: relative;
