@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/ico" sizes="48x48" href="./images/favicon.ico">
+  <link rel="icon" type="image/x-icon" sizes="48x48" href="./images/favicon.ico">
   
   <title>Portfolio Project</title>
  <script src="script.js" defer></script>
@@ -14,13 +14,13 @@
 
   <header>
     <section class="nav-container Wrapper">
-      <img src="images/logo.svg" alt="Logo" class="logo" width="140px">
+      <img src="images/logo.svg" alt="Logo" class="logo" width="140">
 
-      <button  id="open-sidebar-button" onclick="openSidebar()"><img src="images/icon-hamburger.svg" alt=""></button>
+      <button id="open-sidebar-button" aria-label="Open menu" onclick="openSidebar()"><img src="images/icon-hamburger.svg" alt=""></button>
       
       <nav id="navbar">
          <ul>
-          <li><button id="close-sidebar-button"  onclick="closeSidebar()"><img src="images/icon-close.svg" alt=""></button></li>
+          <li><button id="close-sidebar-button" aria-label="Close menu" onclick="closeSidebar()"><img src="images/icon-close.svg" alt=""></button></li>
           <li><a href="#" class="link">About</a></li>
           <li><a href="#">Careers</a></li>
           <li><a href="#">Events</a></li>
@@ -42,7 +42,6 @@
     <section class="Interactive Wrapper">
   
       <picture class="interactive-image">
-        <source media="(min-width: 1100px)" srcset="images/desktop/image-interactive.jpg" width="731" height="500"/>
         <source media="(min-width: 700px)" srcset="images/desktop/image-interactive.jpg"  width="731" height="500"/>
         <img src="images/mobile/image-interactive.jpg" alt="Playing on a VR game" width="654" height="448"/>
       </picture>
@@ -63,33 +62,28 @@
       <div class="activities-container">
         <div class="activity">
           <picture class="interactive-image">
-            <source media="(min-width: 1100px)" srcset="images/Desktop/image-deep-earth.jpg" width="256" height="450"/>
-            <source media="(min-width: 700px)" srcset="images/Desktop/image-deep-earth.jpg"  width="256" height="450"/>
+            <source media="(min-width: 700px)" srcset="images/desktop/image-deep-earth.jpg"  width="256" height="450"/>
             <img src="images/mobile/image-deep-earth.jpg" alt="Earth" width="654" height="240"/>
-
-            <h3>Deep earth</h3>
           </picture>
+          <h3>Deep earth</h3>
         </div>
         <div class="activity">
           <picture class="interactive-image">
-            <source media="(min-width: 1100px)" srcset="images/Desktop/image-night-arcade.jpg" width="256" height="450"/>
-            <source media="(min-width: 700px)" srcset="images/Desktop/image-night-arcade.jpg"  width="256" height="450"/>
+            <source media="(min-width: 700px)" srcset="images/desktop/image-night-arcade.jpg"  width="256" height="450"/>
             <img src="images/mobile/image-night-arcade.jpg" alt="Arcade Games" width="654" height="240"/>
           </picture>
           <h3>Night arcade</h3>
         </div>
         <div class="activity">
           <picture class="interactive-image">
-            <source media="(min-width: 1100px)" srcset="images/Desktop/image-soccer-team.jpg" width="256" height="450"/>
-            <source media="(min-width: 700px)" srcset="images/Desktop/image-soccer-team.jpg"  width="256" height="450"/>
+            <source media="(min-width: 700px)" srcset="images/desktop/image-soccer-team.jpg"  width="256" height="450"/>
             <img src="images/mobile/image-soccer-team.jpg" alt="Soccer Player" width="654" height="240"/>
           </picture>
           <h3>Soccer team VR</h3>
         </div>
         <div class="activity">
           <picture class="interactive-image">
-            <source media="(min-width: 1100px)" srcset="images/Desktop/image-grid.jpg" width="256" height="450"/>
-            <source media="(min-width: 700px)" srcset="images/Desktop/image-grid.jpg"  width="256" height="450"/>
+            <source media="(min-width: 700px)" srcset="images/desktop/image-grid.jpg"  width="256" height="450"/>
             <img src="images/mobile/image-grid.jpg" alt="Sports Car" width="654" height="240"/>
           </picture>
 
@@ -97,8 +91,7 @@
         </div>
         <div class="activity">
           <picture class="interactive-image">
-            <source media="(min-width: 1100px)" srcset="images/Desktop/image-from-above.jpg" width="256" height="450"/>
-            <source media="(min-width: 700px)" srcset="images/Desktop/image-from-above.jpg"  width="256" height="450"/>
+            <source media="(min-width: 700px)" srcset="images/desktop/image-from-above.jpg"  width="256" height="450"/>
             <img src="images/mobile/image-from-above.jpg" alt="Roads" width="654" height="240"/>
           </picture>
 
@@ -106,17 +99,15 @@
         </div>
         <div class="activity">
           <picture class="interactive-image">
-            <source media="(min-width: 1100px)" srcset="images/Desktop/image-pocket-borealis.jpg" width="256" height="450"/>
-            <source media="(min-width: 700px)" srcset="images/Desktop/image-pocket-borealis.jpg"  width="256" height="450"/>
-            <img src="images/mobile/image-pocket-borealis.jpg" alt="The sky at nitght" width="654" height="240"/>
+            <source media="(min-width: 700px)" srcset="images/desktop/image-pocket-borealis.jpg"  width="256" height="450"/>
+            <img src="images/mobile/image-pocket-borealis.jpg" alt="The sky at night" width="654" height="240"/>
           </picture>
 
           <h3>Pocket borealis</h3>
         </div>
         <div class="activity">
           <picture class="interactive-image">
-            <source media="(min-width: 1100px)" srcset="images/Desktop/image-curiosity.jpg" width="256" height="450"/>
-            <source media="(min-width: 700px)" srcset="images/Desktop/image-curiosity.jpg"  width="256" height="450"/>
+            <source media="(min-width: 700px)" srcset="images/desktop/image-curiosity.jpg"  width="256" height="450"/>
             <img src="images/mobile/image-curiosity.jpg" alt="Robot" width="654" height="240"/>
           </picture>
 
@@ -124,8 +115,7 @@
         </div>
         <div class="activity">
           <picture class="interactive-image">
-            <source media="(min-width: 1100px)" srcset="images/Desktop/image-fisheye.jpg" width="256" height="450"/>
-            <source media="(min-width: 700px)" srcset="images/Desktop/image-fisheye.jpg"  width="256" height="450"/>
+            <source media="(min-width: 700px)" srcset="images/desktop/image-fisheye.jpg"  width="256" height="450"/>
             <img src="images/mobile/image-fisheye.jpg" alt="The beach from a narrow angle" width="654" height="240"/>
           </picture>
 

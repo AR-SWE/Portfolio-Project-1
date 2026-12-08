@@ -5,7 +5,7 @@
   font-family: 'Alata';
   font-style: normal;
   font-weight: 400;
-  src: url('/fonts/alata-v11-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('fonts/alata-v11-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 /* josefin-sans-300 - latin */
 @font-face {
@@ -13,7 +13,7 @@
   font-family: 'Josefin Sans';
   font-style: normal;
   font-weight: 300;
-  src: url('/fonts/josefin-sans-v33-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('fonts/josefin-sans-v33-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 }
 
@@ -51,7 +51,7 @@
         width: 8ch;
     }
     p{
-        font-family: Alata, Open_Sans, Roboto, 'sans-serif';
+        font-family: 'Alata', Arial, Helvetica, sans-serif;
         font-weight: 400;
         line-height: 1.9;
         font-size: min(15px, 4vw);
@@ -91,7 +91,6 @@
 
     a, button{
         -webkit-tap-highlight-color: transparent;
-        -webkit-focus-ring-color: transparent;
     }
 
     .visually-hidden {
@@ -183,10 +182,12 @@
                 height: 100dvh;
                 width: 100%;
                 z-index: 10;
-                transition: right 300ms ease-in-out;
+                visibility: hidden;
+                transition: right 300ms ease-in-out, visibility 300ms;
             }
             nav.show{
                 right: 0;
+                visibility: visible;
             }
             nav ul{
                 flex-direction: column;
@@ -265,7 +266,7 @@
         padding-block-end: calc(100 / 16 * 1rem);
         
         @media(min-width: calc(1100 / 16 * 1rem)){
-            grid-template-columns: 8vw 42vw 42vw 8vw;
+            grid-template-columns: 8% 1fr 1fr 8%;
             
         }
 
@@ -397,8 +398,6 @@
                 background-color: var(--c-black);
             }
             .activity:hover{
-                cursor: pointer;
-
                 img{
                     filter: opacity(0.4);
                 }
