@@ -1,7 +1,7 @@
 {
-  "name": "portfolio-project-1",
+  "name": "loopstudios-landing-page",
   "version": "1.0.0",
-  "description": "",
+  "description": "Responsive landing page for a fictional VR studio, built with HTML, Sass and JavaScript",
   "main": "script.js",
   "scripts": {
     "build": "sass style.scss style.css --style=expanded --no-source-map",
