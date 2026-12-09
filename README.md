@@ -2,7 +2,7 @@
 
 A responsive landing page for a fictional VR studio, built from a design mockup for mobile, tablet and desktop screens.
 
-**Live site:** (https://portfolio-loopstudios.netlify.app/)
+**Live site:** [portfolio-loopstudios.netlify.app](https://portfolio-loopstudios.netlify.app/)
 
 ## Features
 
