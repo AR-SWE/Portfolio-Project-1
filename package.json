@@ -1,0 +1,25 @@
+{
+  "name": "portfolio-project-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "build": "sass style.scss style.css --style=expanded --no-source-map",
+    "watch": "sass --watch style.scss style.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AR-SWE/Portfolio-Project-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AR-SWE/Portfolio-Project-1/issues"
+  },
+  "homepage": "https://github.com/AR-SWE/Portfolio-Project-1#readme",
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}
