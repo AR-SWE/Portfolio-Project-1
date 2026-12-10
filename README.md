@@ -43,6 +43,10 @@ Then open `index.html` in a browser.
 
 Edit `style.scss`, not `style.css`, which is generated.
 
+## License
+
+The code in this repository is available under the [MIT License](LICENSE). The design and images belong to Frontend Mentor and are not covered by this license.
+
 ## Credits
 
 This project is a solution to the [Loopstudios landing page challenge](https://www.frontendmentor.io/challenges/loopstudios-landing-page-N88J5Onjw) on [Frontend Mentor](https://www.frontendmentor.io). The design and images are provided by Frontend Mentor.
